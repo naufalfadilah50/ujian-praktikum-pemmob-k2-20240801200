@@ -1,10 +1,10 @@
-name: ujian_praktikum_pemmob_20240801200
-description: Aplikasi Katalog Buku - Ujian Praktikum Pemrograman Mobile Paket 1
-publish_to: "none"
+name: campus_lost_and_found
+description: "Ujian Praktikum Pemrograman Mobile Paket 3 (Set B) - Campus Lost & Found (NIM 20240801200)"
+publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ">=3.3.0 <4.0.0"
+  sdk: ^3.13.3
 
 dependencies:
   flutter:
@@ -12,15 +12,16 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: any
+  cupertino_icons: ^1.0.8
   http: ^1.2.2
-  path_provider: ^2.1.4
-  geolocator: ^13.0.1
+  geolocator: ^13.0.2
+  path_provider: ^2.1.5
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^4.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
-  generate: true
   uses-material-design: true
+  generate: true
